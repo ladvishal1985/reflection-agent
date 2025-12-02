@@ -1,0 +1,26 @@
+# -------------------------
+# Python / Virtual Env
+# -------------------------
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.cache
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
